@@ -1,0 +1,51 @@
+body {
+    margin: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.card {
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    width: 400px;
+    margin: 0px auto;
+    text-align: center;
+    /* color: #2b2839; */
+    /* background: #ddebf8; */
+    /* border-bottom: 6px solid #d8cefe; */
+
+    color: #540b0e;
+    background: #e09f3e;
+
+    box-shadow: 5px 5px 5px #d8cefe;
+}
+
+@keyframes move {
+    0% {
+        transform: translate(0);
+    }
+    100% {
+        transform: translateY(-2px);
+        transform: translateX(-2px);
+    }
+    /* 100% {
+        transform: translate(0);
+    } */
+}
+
+.hove:hover {
+    box-shadow: 10px 10px 10px #d8cefe;
+    animation-name: move;
+    animation-duration: 0.5s;
+    /* animation-timing-function: ease-in; */
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+}
+
+.profile_pic {
+    width: 150px;
+}
+
+.border_blue {
+    border: 1px dotted blue;
+}
